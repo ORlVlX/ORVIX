@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 48" width="172" height="48" role="img" aria-labelledby="orvix-title orvix-desc">
+  <title id="orvix-title">ORVIX — Logotipo horizontal para fondos oscuros</title>
+  <desc id="orvix-desc">Versión horizontal del logotipo ORVIX: símbolo de apertura y palabra ORVIX. Palabra en blanco para fondos oscuros.</desc>
+  <g id="simbolo" transform="scale(0.75)">
+    <rect width="64" height="64" rx="16" fill="#3B82F6"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="7.2" stroke-linecap="round">
+      <path d="M24.02 18.71 A15.5 15.5 0 0 1 39.98 18.71"/>
+      <path d="M45.29 24.02 A15.5 15.5 0 0 1 45.29 39.98"/>
+      <path d="M39.98 45.29 A15.5 15.5 0 0 1 24.02 45.29"/>
+      <path d="M18.71 39.98 A15.5 15.5 0 0 1 18.71 24.02"/>
+    </g>
+  </g>
+  <g id="palabra" transform="translate(62 11) scale(0.0357143)" fill="#FFFFFF">
+    <path d="M384 742Q252 742 174.0 669.5Q96 597 96 462V294Q96 159 174.0 86.5Q252 14 384 14Q516 14 594.0 86.5Q672 159 672 294V462Q672 597 594.0 669.5Q516 742 384 742ZM384 624Q458 624 499.0 581.0Q540 538 540 466V290Q540 218 499.0 175.0Q458 132 384 132Q311 132 269.5 175.0Q228 218 228 290V466Q228 538 269.5 581.0Q311 624 384 624Z M834 728V28H1138Q1204 28 1253.0 51.0Q1302 74 1329.0 116.0Q1356 158 1356 215V227Q1356 290 1326.0 329.0Q1296 368 1252 386V404Q1292 406 1314.0 431.5Q1336 457 1336 499V728H1204V518Q1204 494 1191.5 479.0Q1179 464 1150 464H966V728ZM966 344H1124Q1171 344 1197.5 318.5Q1224 293 1224 251V241Q1224 199 1198.0 173.5Q1172 148 1124 148H966Z M1642 728 1464 28H1600L1748 643H1762L1910 28H2046L1868 728Z M2176 728V28H2308V728Z M2442 728 2647 375 2444 28H2594L2733 281H2751L2890 28H3040L2837 375L3042 728H2892L2751 469H2733L2592 728Z"/>
+  </g>
+</svg>

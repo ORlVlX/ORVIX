@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="orvix-title orvix-desc">
+  <title id="orvix-title">ORVIX</title>
+  <desc id="orvix-desc">Favicon de ORVIX.</desc>
+  <g id="favicon">
+    <rect width="64" height="64" rx="16" fill="#3B82F6"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="8.4" stroke-linecap="round">
+      <path d="M24.40 18.84 A15.2 15.2 0 0 1 39.60 18.84"/>
+      <path d="M45.16 24.40 A15.2 15.2 0 0 1 45.16 39.60"/>
+      <path d="M39.60 45.16 A15.2 15.2 0 0 1 24.40 45.16"/>
+      <path d="M18.84 39.60 A15.2 15.2 0 0 1 18.84 24.40"/>
+    </g>
+  </g>
+</svg>

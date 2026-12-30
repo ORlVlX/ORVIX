@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="orvix-title orvix-desc">
+  <title id="orvix-title">ORVIX — Símbolo</title>
+  <desc id="orvix-desc">Monograma geométrico: un anillo de apertura dividido en cuatro segmentos blancos sobre un cuadrado azul eléctrico.</desc>
+  <g id="simbolo">
+    <rect width="64" height="64" rx="16" fill="#3B82F6"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="7.2" stroke-linecap="round">
+      <path d="M24.02 18.71 A15.5 15.5 0 0 1 39.98 18.71"/>
+      <path d="M45.29 24.02 A15.5 15.5 0 0 1 45.29 39.98"/>
+      <path d="M39.98 45.29 A15.5 15.5 0 0 1 24.02 45.29"/>
+      <path d="M18.71 39.98 A15.5 15.5 0 0 1 18.71 24.02"/>
+    </g>
+  </g>
+</svg>
